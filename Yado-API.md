@@ -57,6 +57,7 @@ body 없음
 ```
 
 ### 글 쓰기
+#### URL
 `POST /api/boards/{boardId}/posts`
 #### REQUEST
 ```
