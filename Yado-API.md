@@ -9,7 +9,11 @@ http://13.125.232.55:8080/
 #### URI
 `GET /api/boards`
 #### REQUEST
+```
+```
 #### RESPONSE
+```
+```
 
 ### 게시판 생성
 #### URI
