@@ -17,7 +17,7 @@ http://13.125.232.55:8080/
 #### URI
 `POST /api/boards`
 #### REQUEST
-```json
+```j
 {
   "boardName": "게시판 이름" // string
 }
