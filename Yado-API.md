@@ -7,12 +7,20 @@ http://13.125.232.55:8080/
 
 ### 게시판 목록
 `GET /api/boards`
+#### REQUEST
+#### RESPONSE
 
 ### 게시판 생성
 `POST /api/boards`
+#### REQUEST
+#### RESPONSE
 
 ### 글 목록 보기
 `GET /api/boards/{boardId}/posts`
+#### REQUEST
+#### RESPONSE
 
 ### 글 쓰기
 `POST /api/boards/{boardId}/posts`
+#### REQUEST
+#### RESPONSE
