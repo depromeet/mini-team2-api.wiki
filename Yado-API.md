@@ -17,13 +17,29 @@ http://13.125.232.55:8080/
 #### URI
 `POST /api/boards`
 #### REQUEST
-```j
+```
 {
-  "boardName": "게시판 이름" // string
+  "boardName": "게시판 이름" (string)
 }
 ```
 #### RESPONSE
+`200 OK`
 ```
+{
+  
+}
+```
+
+`400 BAD REQUEST`
+```
+{
+}
+```
+
+`500 INTERNAL SERVER ERROR`
+```
+{
+}
 ```
 
 ### 글 목록 보기
