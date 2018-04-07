@@ -6,7 +6,7 @@ http://13.125.232.55:8080/
 ## API
 
 ### 게시판 목록
-`GET /api/boards`
+#### `GET /api/boards`
 #### REQUEST
 #### RESPONSE
 
