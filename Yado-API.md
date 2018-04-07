@@ -9,6 +9,9 @@ http://13.125.232.55:8080/
 #### URI
 `GET /api/boards`
 #### REQUEST
+```
+body 없음
+```
 #### RESPONSE
 ```
 ```
@@ -46,6 +49,9 @@ http://13.125.232.55:8080/
 #### URI
 `GET /api/boards/{boardId}/posts`
 #### REQUEST
+```
+body 없음
+```
 #### RESPONSE
 ```
 ```
