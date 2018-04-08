@@ -13,7 +13,21 @@ http://13.125.232.55:8080/
 body 없음
 ```
 #### RESPONSE
-```
+```json
+[
+    {
+        "id": 1,
+        "name": "test"
+    },
+    {
+        "id": 2,
+        "name": "test2"
+    },
+    {
+        "id": 3,
+        "name": "test3"
+    }
+]
 ```
 
 ### 게시판 생성
@@ -28,9 +42,6 @@ body 없음
 #### RESPONSE
 `200 OK`
 ```
-{
-  
-}
 ```
 
 `400 BAD REQUEST`
@@ -54,6 +65,7 @@ body 없음
 ```
 #### RESPONSE
 ```
+
 ```
 
 ### 글 쓰기
