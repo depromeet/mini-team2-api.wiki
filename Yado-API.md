@@ -83,3 +83,13 @@ body 없음
 #### RESPONSE
 ```
 ```
+
+### 글 개별 조회
+#### URL
+`GET /api/boards/{boardId}/posts/{postId}
+#### REQUEST
+```
+```
+#### RESPONSE
+```
+```
