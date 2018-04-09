@@ -36,24 +36,22 @@ body 없음
 #### REQUEST
 ```
 {
-  "boardName": "게시판 이름" (string)
+  "name": "게시판 이름" (string)
 }
 ```
 #### RESPONSE
-`200 OK`
+`201 CREATED`
 ```
 ```
 
 `400 BAD REQUEST`
 ```
-{
-}
+(미완성)
 ```
 
 `500 INTERNAL SERVER ERROR`
 ```
-{
-}
+(미완성)
 ```
 
 ### 글 목록 보기
