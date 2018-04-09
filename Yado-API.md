@@ -5,7 +5,14 @@ http://13.125.232.55:8080/
 
 ## API
 
-### 게시판 목록
+|이름|method|uri|
+|-|-|-|
+|게시판 목록 조회|GET|/api/boards|
+|게시판 생성|POST|/api/boards|
+|글 목록 조회|GET|/api/boards/{boardId}/posts|
+|글 생성|POST|/api/boards/{boardId}/posts|
+
+### 게시판 목록 조회
 #### URI
 `GET /api/boards`
 #### REQUEST
