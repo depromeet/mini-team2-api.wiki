@@ -9,7 +9,7 @@ http://13.125.232.55:8080/
 |-|-|-|
 |[게시판 목록 조회](https://github.com/depromeet/mini-team2-api/wiki/Yado-API#%EA%B2%8C%EC%8B%9C%ED%8C%90-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)|GET|/api/boards|
 |[게시판 생성](https://github.com/depromeet/mini-team2-api/wiki/Yado-API#%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%83%9D%EC%84%B1)|POST|/api/boards|
-|글 목록 조회|GET|/api/boards/{boardId}/posts|
+|[글 목록 조회](https://github.com/depromeet/mini-team2-api/wiki/Yado-API#%EA%B8%80-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)|GET|/api/boards/{boardId}/posts|
 |글 생성|POST|/api/boards/{boardId}/posts|
 
 ### 게시판 목록 조회
