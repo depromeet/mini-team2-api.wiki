@@ -61,7 +61,7 @@ body 없음
 (미완성)
 ```
 
-### 글 목록 보기
+### 글 목록 조회
 #### URI
 `GET /api/boards/{boardId}/posts`
 #### REQUEST
@@ -73,7 +73,7 @@ body 없음
 
 ```
 
-### 글 쓰기
+### 글 생성
 #### URL
 `POST /api/boards/{boardId}/posts`
 #### REQUEST
