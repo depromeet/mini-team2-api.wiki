@@ -152,3 +152,12 @@ body 없음
     "createdAt": "2018-04-09T16:59:53"
 }
 ```
+`400 BAD REQUEST`
+```
+(미구현)
+```
+
+`500 INTERNAL SERVER ERROR`
+```
+(미구현)
+```
