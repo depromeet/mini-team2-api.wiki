@@ -72,13 +72,35 @@ body 없음
 ```
 #### RESPONSE
 ```
-{
-  "boardId": 1,
-  "title": "string",
-  "content": "string",
-  "latitude": "string, optional",
-  "longitude": "string, optional"
-}
+[
+    {
+        "id": 1,
+        "boardId": 1,
+        "title": "?????",
+        "content": "?????",
+        "latitude": "1",
+        "longitude": "2",
+        "createdAt": "2018-04-09T16:59:53"
+    },
+    {
+        "id": 2,
+        "boardId": 1,
+        "title": "제목입니다",
+        "content": "내용입니다",
+        "latitude": null,
+        "longitude": null,
+        "createdAt": "2018-04-09T17:02:38"
+    },
+    {
+        "id": 3,
+        "boardId": 1,
+        "title": "제목입니다",
+        "content": "내용입니다",
+        "latitude": null,
+        "longitude": null,
+        "createdAt": "2018-04-09T17:04:45"
+    }
+]
 ```
 
 ### 글 생성
@@ -86,7 +108,13 @@ body 없음
 `POST /api/boards/{boardId}/posts`
 #### REQUEST
 ```
-
+{
+  "boardId": 1,
+  "title": "string",
+  "content": "string",
+  "latitude": "string, optional",
+  "longitude": "string, optional"
+}
 ```
 #### RESPONSE
 201 CREATED
