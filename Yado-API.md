@@ -50,16 +50,17 @@ body 없음
 #### RESPONSE
 `201 CREATED`
 ```
+없음
 ```
 
 `400 BAD REQUEST`
 ```
-(미완성)
+(미구현)
 ```
 
 `500 INTERNAL SERVER ERROR`
 ```
-(미완성)
+(미구현)
 ```
 
 ### 글 목록 조회
@@ -71,7 +72,13 @@ body 없음
 ```
 #### RESPONSE
 ```
-
+{
+  "boardId": 1,
+  "title": "string",
+  "content": "string",
+  "latitude": "string, optional",
+  "longitude": "string, optional"
+}
 ```
 
 ### 글 생성
@@ -79,9 +86,22 @@ body 없음
 `POST /api/boards/{boardId}/posts`
 #### REQUEST
 ```
+
 ```
 #### RESPONSE
+201 CREATED
 ```
+없음
+```
+
+400 BAD REQUEST
+```
+(미구현)
+```
+
+500 INTERNAL SERVER ERROR
+```
+(미구현)
 ```
 
 ### 글 개별 조회
@@ -89,7 +109,18 @@ body 없음
 `GET /api/boards/{boardId}/posts/{postId}`
 #### REQUEST
 ```
+body 없음
 ```
 #### RESPONSE
+200 OK
 ```
+{
+    "id": 1,
+    "boardId": 1,
+    "title": "?????",
+    "content": "?????",
+    "latitude": "1",
+    "longitude": "2",
+    "createdAt": "2018-04-09T16:59:53"
+}
 ```
