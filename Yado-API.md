@@ -27,19 +27,19 @@ body 없음
         "id": 1,
         "name": "test",
         "subwayId": 0,
-        "image": null
+        "image": "string (url)"
     },
     {
         "id": 2,
         "name": "test2",
         "subwayId": 0,
-        "image": null
+        "image": "string (url)"
     },
     {
         "id": 3,
         "name": "test3",
         "subwayId": 0,
-        "image": null
+        "image": "string (url)"
     }
 ]
 ```
