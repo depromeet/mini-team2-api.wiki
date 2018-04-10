@@ -87,7 +87,11 @@ body 없음
         "content": "?????",
         "latitude": "1",
         "longitude": "2",
-        "createdAt": "2018-04-09T16:59:53"
+        "createdAt": "2018-04-09T16:59:53",
+        "openedAt": null,
+        "closedAt": null,
+        "phone": null,
+        "nearestExit": null
     },
     {
         "id": 2,
@@ -96,7 +100,11 @@ body 없음
         "content": "내용입니다",
         "latitude": null,
         "longitude": null,
-        "createdAt": "2018-04-09T17:02:38"
+        "createdAt": "2018-04-09T17:02:38",
+        "openedAt": null,
+        "closedAt": null,
+        "phone": null,
+        "nearestExit": null
     },
     {
         "id": 3,
@@ -105,7 +113,11 @@ body 없음
         "content": "내용입니다",
         "latitude": null,
         "longitude": null,
-        "createdAt": "2018-04-09T17:04:45"
+        "createdAt": "2018-04-09T17:04:45",
+        "openedAt": null,
+        "closedAt": null,
+        "phone": null,
+        "nearestExit": null
     }
 ]
 ```
@@ -120,7 +132,11 @@ body 없음
   "title": "string",
   "content": "string",
   "latitude": "string, optional",
-  "longitude": "string, optional"
+  "longitude": "string, optional",
+  "openedAt": "string",
+  "closedAt": "string",
+  "phone": "string",
+  "nearestExit": "string"
 }
 ```
 #### RESPONSE
@@ -154,9 +170,13 @@ body 없음
     "boardId": 1,
     "title": "?????",
     "content": "?????",
-    "latitude": "1",
-    "longitude": "2",
+    "latitude": "string",
+    "longitude": "string",
     "createdAt": "2018-04-09T16:59:53"
+    "openedAt": "string",
+    "closedAt": "string",
+    "phone": "string",
+    "nearestExit": "string"
 }
 ```
 `400 BAD REQUEST`
