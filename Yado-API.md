@@ -25,15 +25,21 @@ body 없음
 [
     {
         "id": 1,
-        "name": "test"
+        "name": "test",
+        "subwayId": 0,
+        "image": null
     },
     {
         "id": 2,
-        "name": "test2"
+        "name": "test2",
+        "subwayId": 0,
+        "image": null
     },
     {
         "id": 3,
-        "name": "test3"
+        "name": "test3",
+        "subwayId": 0,
+        "image": null
     }
 ]
 ```
@@ -45,6 +51,7 @@ body 없음
 ```
 {
   "name": "게시판 이름" (string)
+  "subwayId": 1 (int, 1~22)
 }
 ```
 #### RESPONSE
